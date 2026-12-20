@@ -2,11 +2,172 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Смена в Ярче</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смена в Ярче — Мобильное приложение</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #f4faf5;
+            color: #1a2e1a;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .header-icon {
+            font-size: 56px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 44px;
+            font-weight: 800;
+            color: #1b5e20;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #558b5a;
+            margin-bottom: 48px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 40px 32px;
+            max-width: 460px;
+            margin: 0 auto 40px;
+            box-shadow: 0 10px 30px rgba(27, 94, 32, 0.1);
+            border: 1px solid #d6ecd8;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 44px rgba(27, 94, 32, 0.16);
+        }
+
+        .card-icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+
+        .card h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1b5e20;
+            margin-bottom: 6px;
+        }
+
+        .card .type {
+            font-size: 14px;
+            font-weight: 700;
+            color: #2e7d32;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card .desc {
+            font-size: 15px;
+            color: #4e6b50;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .card .version {
+            font-size: 14px;
+            color: #2e7d32;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #2e7d32;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 16px 36px;
+            border-radius: 14px;
+            transition: background 0.2s ease, transform 0.15s ease;
+            box-shadow: 0 6px 16px rgba(46, 125, 50, 0.3);
+        }
+
+        .btn:hover {
+            background: #1b5e20;
+            transform: scale(1.03);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .footer {
+            font-size: 14px;
+            color: #6b8f6e;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #d6ecd8;
+        }
+
+        .footer .author {
+            color: #2e7d32;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 32px;
+            }
+            .card {
+                padding: 28px 20px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Смена в Ярче</h1>
-    <p>Мобильное приложение для сотрудников супермаркета.</p>
-    <p><a href="app-release.apk">Скачать APK</a></p>
+    <div class="container">
+        <div class="header-icon">🛒</div>
+        <h1>Смена в Ярче</h1>
+        <p class="subtitle">Мобильное приложение для сотрудников супермаркета</p>
+
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h2>Мобильное приложение</h2>
+            <div class="type">Android — APK</div>
+            <p class="desc">
+                Чек-лист задач на смену, учёт списаний, профиль сотрудника.
+                Работает полностью локально, без интернета и сложной настройки.
+            </p>
+            <div class="version">Версия 1.0</div>
+            <a class="btn" href="app-release.apk" download>
+                ⬇ Скачать APK
+            </a>
+        </div>
+
+        <div class="footer">
+            © 2026 — Авторский лендинг<br>
+            <span class="author">Перелыгина Юлия Александровна · ИС-151</span>
+        </div>
+    </div>
 </body>
 </html>
